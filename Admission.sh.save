@@ -1,0 +1,33 @@
+#!/bin/bash
+
+#Creating a School Admission  Invoice
+
+echo "==================================="
+echo "Welcome to The University of Leonel"
+echo "===================================
+
+# Choosing your MBA Course
+
+echo " We offer the following course"
+
+echo " 1 -MBA in Business Administration"
+
+sleep 2
+echo " 2 -MBA in Public Law"
+sleep 2
+echo " 3 -MBA Software engineering"
+sleep 2
+echo " 4 -MBA Data Science"
+
+read -p "What Course will you like to study:" course 
+
+echo "Great choice!! You have choose $course"
+ 
+if [[ $course == 1 ]]; then
+
+		Reg_fee=1000
+	   	School_fee=12000
+elif [[ $course == 2 ]]; then 
+
+		
+	  
